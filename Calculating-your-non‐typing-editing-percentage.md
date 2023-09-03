@@ -18,4 +18,6 @@ Enter this value in the settings and do the evaluation again. If done correctly,
 
 # A word about this thing
 
-This might not work for you. Honestly, the only person I tested this on is myself. If it doesn't, then set it to a `0` or any other arbitrary number, I guess. There is no way to track the "real editing" time anyway ¯\_(ツ)_/¯. 
+This might not work for you. Honestly, the only person I tested this on is myself. If it doesn't, then set it to a `0` or any other arbitrary number, I guess. There is no way to track the "real editing" time anyway ¯\_(ツ)_/¯.
+
+Also, I realize that this variable may change depending on the mood, or type of a document being edited, time of the day, your habits changing, etc... But at least for me I think it works with the most notes I edit (at least I hope so), and if anything changes dramatically I can just re-calibrate.
