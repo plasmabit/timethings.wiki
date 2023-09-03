@@ -1,4 +1,4 @@
-# What is Non-typing editing time percentage
+# What is non-typing editing time percentage
 
 Non-typing editing time percentage is a measure of the proportion of time spent not actively typing during the process of editing a document. This variable quantifies the duration in which an individual engages in tasks other than directly inputting new text or making textual revisions.
 
