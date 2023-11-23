@@ -1,6 +1,6 @@
 # Using BRAT
 
-BRAT is a plugin which allows you to easily install other plugins not available in the community plugin list.
+[BRAT](https://github.com/TfTHacker/obsidian42-brat) is a plugin which allows you to easily install other plugins not available in the community plugin list.
 
 - Install BRAT through the community plugin list, or just follow [this link](https://obsidian.md/plugins?id=brat)
 - Go to BRAT settings and click "Add Beta plugin"
