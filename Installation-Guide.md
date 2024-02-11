@@ -1,4 +1,4 @@
-# Via "Community Plugins List"
+# Via "Community Plugins" list
 - Follow this [link](https://obsidian.md/plugins?id=timethings)
 
 # Using BRAT
