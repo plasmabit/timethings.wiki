@@ -1,3 +1,6 @@
+# Via "Community Plugins List"
+- Follow this [link](https://obsidian.md/plugins?id=timethings)
+
 # Using BRAT
 
 [BRAT](https://github.com/TfTHacker/obsidian42-brat) is a plugin which allows you to easily install other plugins not available in the community plugin list.
